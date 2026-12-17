@@ -76,7 +76,7 @@ postgres:
   enabled: true
   image:
     repository: postgres
-    tag: "16-alpine"
+    tag: "16.16-alpine"
     pullPolicy: IfNotPresent
   database: alien_agents
   username: alien_agents
